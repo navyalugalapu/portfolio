@@ -26,7 +26,14 @@
     </nav>
 
     <section class="hero" id="home">
+      <span class="bit" style="left: 6%; top: 12%" aria-hidden="true"
+        >&lt;/&gt;</span
+      ><span class="bit" style="left: 47%; top: 20%" aria-hidden="true">♡</span
+      ><span class="bit" style="left: 42%; bottom: 9%" aria-hidden="true"
+        >{ }</span
+      ><span class="bit" style="right: 6%; top: 10%" aria-hidden="true">✦</span>
       <div>
+        <span class="pill">☕ Welcome to my Code Café</span>
         <h1>Hello, I’m <span>Navya!</span></h1>
         <h3>Computer Science Engineering Student</h3>
         <p>Creative Thinker | Aspiring Web Developer</p>
@@ -212,13 +219,42 @@
           <h3>🏆 Zignasa Hackathon, 2025</h3>
           <p>Participant</p>
         </div>
-        <div class="card empty">
-          <h3>Certificate</h3>
-          <p>Space for your next certificate</p>
+        <div class="card cert">
+          <img src="certificates/ibm.jpg" alt="IBM SkillsBuild certificate" />
+          <h3>Getting Started with Cybersecurity</h3>
+          <p>IBM SkillsBuild, December 2026</p>
+          <div class="row">
+            <a
+              class="btn"
+              target="_blank"
+              rel="noopener"
+              href="certificates/ibm.pdf"
+              >View</a
+            ><a
+              class="btn line"
+              target="_blank"
+              rel="noopener"
+              href="https://www.credly.com/badges/57c926d0-7fa7-444b-84b1-d38fd94bf3e1"
+              >Verify</a
+            >
+          </div>
         </div>
-        <div class="card empty">
-          <h3>Achievement</h3>
-          <p>Space for a verified achievement</p>
+        <div class="card cert">
+          <img
+            src="certificates/passport.jpg"
+            alt="Passport To Earning certificate"
+          />
+          <h3>Digital Productivity with AI</h3>
+          <p>Passport To Earning, December 2026. Score: 100%</p>
+          <div class="row">
+            <a
+              class="btn"
+              target="_blank"
+              rel="noopener"
+              href="certificates/passport.pdf"
+              >View</a
+            >
+          </div>
         </div>
       </div>
     </section>
@@ -239,27 +275,33 @@
 
     <section id="contact">
       <h2>Let’s connect ♡</h2>
-      <div class="grid">
-        <div>
+      <div class="connect">
+        <div class="card">
+          <h3>Get in touch</h3>
           <p>Have an opportunity or an idea? Reach out.</p>
-          <div class="row">
-            <a
-              class="btn line"
-              target="_blank"
-              rel="noopener"
-              href="https://github.com/navyalugalapu"
-              >GitHub</a
-            ><a
-              class="btn line"
-              id="linkedin"
-              target="_blank"
-              rel="noopener"
-              hidden
-              >LinkedIn</a
-            ><a class="btn line" id="email" hidden>Email</a>
-          </div>
+          <a class="way" href="mailto:navyalugalapu@gmail.com"
+            ><span aria-hidden="true">✉️</span>
+            <div><b>Email</b>navyalugalapu@gmail.com</div></a
+          >
+          <a
+            class="way"
+            target="_blank"
+            rel="noopener"
+            href="https://www.linkedin.com/in/navya-lugalapu-14b52b369"
+            ><span aria-hidden="true">💼</span>
+            <div><b>LinkedIn</b>Navya Lugalapu</div></a
+          >
+          <a
+            class="way"
+            target="_blank"
+            rel="noopener"
+            href="https://github.com/navyalugalapu"
+            ><span aria-hidden="true">💻</span>
+            <div><b>GitHub</b>navyalugalapu</div></a
+          >
         </div>
-        <form id="form">
+        <form id="form" class="card">
+          <h3>Send a message</h3>
           <input
             required
             placeholder="Name"

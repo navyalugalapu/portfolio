@@ -1,6 +1,5 @@
-// Add your details between the quotes
-const MY_EMAIL = "";
-const MY_LINKEDIN = "";
+// Contact form messages go to this address
+const MY_EMAIL = "navyalugalapu@gmail.com";
 
 const $ = (id) => document.getElementById(id);
 
@@ -35,16 +34,6 @@ document.querySelectorAll(".card").forEach((card) => {
   card.classList.add("reveal");
   observer.observe(card);
 });
-
-// Show contact links once the details are filled in
-if (MY_LINKEDIN) {
-  $("linkedin").href = MY_LINKEDIN;
-  $("linkedin").hidden = false;
-}
-if (MY_EMAIL) {
-  $("email").href = "mailto:" + MY_EMAIL;
-  $("email").hidden = false;
-}
 
 // Contact form: opens the visitor's email app with the message filled in
 $("form").onsubmit = (event) => {

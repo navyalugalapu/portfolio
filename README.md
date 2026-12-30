@@ -1,12 +1,14 @@
-<div align="center">
+ <div align="center">
 
 # 🍫 Navya's Portfolio ✨
 
-*A cozy little corner of the internet where my projects and skills live.*
+*A little space to showcase my journey, skills and creations.*
 
 [![Live Site](https://img.shields.io/badge/🌐_Live_Site-Visit_Now-e9bfa9?style=for-the-badge&labelColor=2c1f1b)](https://navyalugalapu.github.io/portfolio/)
+
 ![HTML5](https://img.shields.io/badge/HTML5-4a342b?style=for-the-badge&logo=html5&logoColor=f6e9dd)
 ![CSS3](https://img.shields.io/badge/CSS3-7d5a47?style=for-the-badge&logo=css3&logoColor=f6e9dd)
+![JavaScript](https://img.shields.io/badge/JavaScript-4a342b?style=for-the-badge&logo=javascript&logoColor=f6e9dd)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-2c1f1b?style=for-the-badge&logo=github&logoColor=f6e9dd)
 
 </div>
@@ -15,63 +17,46 @@
 
 ## 👩‍💻 About
 
-Hi, I'm **Navya**! 👋 I'm a student who loves building things for the web.
-This portfolio is built from scratch with plain HTML and CSS, with no frameworks and just a lot of care. 💛
+Hi, I'm **Navya**, a Computer Science Engineering student and aspiring web developer passionate about creating and exploring technology.
 
-## 🌟 Features
+## ✨ Highlights
 
-- 🎀 Cute, cozy design with a custom script heading font
-- 🧁 Clearly divided sections that are easy to scroll through
-- 🎨 Warm chocolate-and-peach colour palette
-- ⚡ Lightweight and fast, with no dependencies
+- 🍫 Cozy chocolate-and-peach themed design
+- 💻 About, Education and Skills
+- 🚀 Personal projects: TaskBloom and Memory Club
+- 🏆 Hackathon experience and certificates
+- 📬 Contact and social links
+- 📱 Responsive portfolio experience
 
-## 🎨 Colour Palette
+## 🛠️ Tech Stack
 
-| Colour | Hex | Used for |
-|--------|-----|----------|
-| 🍫 Chocolate | `#2c1f1b` | Background |
-| ☕ Mocha | `#4a342b` | Cards |
-| 🤎 Cocoa | `#7d5a47` | Borders |
-| 🥛 Latte | `#d7b8a0` | Muted text |
-| 🍦 Cream | `#f6e9dd` | Main text |
-| 🍑 Peach | `#e9bfa9` | Accent |
-
-## 🛠️ Built With
-
-- **HTML5**: structure
-- **CSS3**: styling and layout
-- **GitHub Pages**: hosting
-
-## 🚀 Run Locally
-
-```bash
-# Clone the repository
-git clone https://github.com/navyalugalapu/portfolio.git
-
-# Go into the folder
-cd portfolio
-
-# Open index.html in your browser
-```
+`HTML5` · `CSS3` · `JavaScript` · `GitHub Pages`
 
 ## 📂 Project Structure
 
-```
+```text
 portfolio/
-├── index.html   # Page content
-└── styles.css   # Styling
+├── index.html
+├── styles.css
+├── script.js
+├── resume.pdf
+└── certificates/
+    ├── ibm.jpg
+    ├── ibm.pdf
+    ├── digital-productivity-ai.jpg
+    └── digital-productivity-ai.pdf
 ```
 
-## 📬 Let's Connect
+## 🌐 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-navyalugalapu-4a342b?style=for-the-badge&logo=github&logoColor=f6e9dd)](https://github.com/navyalugalapu)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-e9bfa9?style=for-the-badge&logo=linkedin&logoColor=2c1f1b)](https://www.linkedin.com/in/navya-lugalapu-14b52b369)
 
 ---
 
 <div align="center">
 
-Made with 💛 and a lot of ☕ by **Navya**
-
-⭐ If you like this, give the repo a star!
+Made with 💛 and a little ☕ by **Navya**
 
 </div>
